@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-05-23",
+  "lastUpdated": "2026-12-31",
   "providers": [
     {
       "name": "AHA Send",
@@ -40,6 +40,32 @@
       "verificationNeeded": null,
       "domainLimit": null,
       "notes": "Additional costs for outgoing data transfer apply."
+    },
+    {
+      "name": "BulkMail",
+      "url": "https://bulkmail.dev/",
+      "location": "Global",
+      "freePlan": true,
+      "freeLimits": "5/d + 150/mo",
+      "payAsYouGo": false,
+      "plans": [
+        {
+          "volume": 50000,
+          "costPerMonth": 14.00,
+          "costPerEmail": 0.00028,
+          "extra": { "blockSize": 1000, "costPerBlock": 0.28, "costPerEmail": 0.00028 }
+        },
+        {
+          "volume": 500000,
+          "costPerMonth": 99.00,
+          "costPerEmail": 0.00020,
+          "extra": { "blockSize": 1000, "costPerBlock": 0.14, "costPerEmail": 0.00014 }
+        }
+      ],
+      "marketingAllowed": true,
+      "verificationNeeded": null,
+      "domainLimit": null,
+      "notes": "HTTP API only, no SMTP. Daily caps: 5,000/d on the $14 plan, 20,000/d on the $99 dedicated IP plan, lower during IP warm-up."
     },
     {
       "name": "Elastic Email",
